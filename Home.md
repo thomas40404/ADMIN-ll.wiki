@@ -1,7 +1,7 @@
 # 📚 Page Wiki - Rapports de Troubleshooting ADMIN 2
 
-Bienvenue sur mes rapports de **Troubleshooting ADMIN 1** !  
-Vous trouverez ci-dessous mes travaux classés par service. Cliquez sur le lien pour accéder directement au rapport.
+Bienvenue sur mes rapports de **TP Admin II** !  
+Vous trouverez ci-dessous mes travaux classés par TP. Cliquez sur le lien pour accéder directement au rapport.
 
 ---
 
